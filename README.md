@@ -67,7 +67,7 @@ With **AI + RAG**, it:
     </tbody>
 </table>
 
-<video src=" " controls preload>
+<video src="https://github.com/user-attachments/assets/bd956666-1ab8-47c0-83eb-ede605d2948b" controls preload>
     Your browser does not support the video tag.
 </video>
 
